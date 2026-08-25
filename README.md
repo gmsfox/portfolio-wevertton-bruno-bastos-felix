@@ -12,5 +12,3 @@ Portfólio acadêmico de Wevertton Bruno Bastos Felix, desenvolvido somente com 
 - `css/style.css`
 - `js/script.js`
 - `imagens/`
-
-Substitua os marcadores `[INSERIR ...]` pelas informações reais antes da publicação. O formulário é uma simulação local e não envia dados para um servidor.
